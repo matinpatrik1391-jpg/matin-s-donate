@@ -1,0 +1,32 @@
+body{
+    background-color: rgb(204, 204, 241)
+}
+.first{
+font-family: Tahoma;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    justify-content: flex-start;
+    margin: 20px;
+    align-items: center;
+    flex-direction: column;
+}
+.number{
+font-family: Tahoma;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    justify-content: flex-start;
+    margin: 20px;
+    align-items: center;
+    flex-direction: column;
+}
+.number-1{
+font-family: Tahoma;
+    font-size: 24px;
+    display: flex;
+    justify-content: flex-start;
+    margin: 20px;
+    align-items: center;
+    flex-direction: column;
+}

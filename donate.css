@@ -1,0 +1,49 @@
+body{
+    background-color: rgb(204, 204, 241);
+    height: 100vh;
+    margin: 0;
+}
+.text{
+    font-family: Tahoma;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    justify-content: flex-start;
+    margin: 20px;
+    align-items: center;
+    flex-direction: column;
+}
+.number{
+    font-family: Tahoma;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px;
+}
+.number-1{
+    font-family: Tahoma;
+    font-size: 24px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px;
+}
+.text-1{
+font-family: Tahoma;
+font-size: 24px;
+display: flex;
+justify-content: flex-start;
+align-items: center;
+flex-direction: column;
+margin: 30px;
+}
+.text-2:hover{
+color: red
+}
+p{
+    margin: 5px;
+}
